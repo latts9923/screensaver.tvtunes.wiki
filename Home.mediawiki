@@ -9,7 +9,7 @@ TvTunes Screensaver is a versatile screensaver that can be used to:
 * Play TV or Movie themes while showing artwork
 * Show a set of different images in various display formats
 
-It was originally designed to work well with [https://github.com/latts9923/script.tvtunes TvTunes] but can also be used to just display images if you would rather theme audio was not played in the background.
+It was originally designed to work well with [https://github.com/latts9923/service.tvtunes TvTunes] but can also be used to just display images if you would rather theme audio was not played in the background.
 
 <br />
 
